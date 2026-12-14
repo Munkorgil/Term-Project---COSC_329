@@ -1,0 +1,31 @@
+question_id,title,hand_label
+16848686,"Chris Pine Ruby ch 10, recursion",Understanding
+29115501,"Why do I encounter ""java.util.NoSuchElementException: head of empty list"" in my recursive summing Scala code?",Evaluating
+23433648,Why does the C# compiler not even warn about endless recursion?,Understanding
+36076506,Python3 NameError: name 'method' is not defined for defined @staticmethod,Evaluating
+77854293,Segmentation fault error in C program while using recursive function,Evaluating
+55734648,Infinite loop vs infinite recursion. Are both undefined?,Understanding
+25760497,Git diff pattern for specific nested directories,Applying
+78222974,Is there a optimal solution for Jump Game Problem using C programming,Evaluating
+79671106,Where did I mess up using the stack in 68k Assembly (recursive factorial),Evaluating
+41140614,"What is the difference between divide and conquer, and branch and reduce?",Analyzing
+77881174,Java gives filealreadyexistsexception when trying to copy files and directories recursively,Evaluating
+31124129,Python Recursive Power,Applying
+48603651,iverilog recursive function causes segmentation fault,Evaluating
+39287320,JS array concatenation for results of recursive flattening,Understanding
+9990728,Getting a folder ID in as few SQL statements as possible,Evaluating
+78180508,Transform Postgres recursive query to Python Pandas Dataframe,Applying
+29201455,Recursive Matrix determinant function?,Applying
+73231053,Understanding a LeetCode recursion problem in Python (322 Coin Change),Understanding
+78149448,Python: Try and Except usage to determine if a file path exists,Applying
+26824521,Laravel recursively get all offsprings of a taxonomy,Applying
+60597884,Python recursive function counting the user,Evaluating
+79142980,How can I recursively remove objects from an array and add those items to a new array?,Applying
+79201001,How to correctly type useTemplateRefsList in a recursive component in Vue 3?,Applying
+78476093,"Is there a difference in Haskell, regarding tail-recursion, between using guards that return boolean values and using (||) operators?",Analyzing
+17573384,How to build a hierarchical tree of hyperlinks from database results using recursion in CodeIgniter,Applying
+79353905,"Why is gfortran able to optimize recursive functions by ""diving deeper"" into the call tree, but gcc is not?",Analyzing
+78032185,Divide class students into breakout rooms,Creating
+79231857,Recursion Inconsistency in Javascript,Evaluating
+48494592,What's the best way to learn about recursive functions and tracing?,Evaluating
+78614447,SAS Code to get Employee Manager Roll-Ups (recursion),Applying
