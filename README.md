@@ -18,7 +18,7 @@ Open `analysis.ipynb` in Jupyter or Google Colab (I found easier) and choose **R
 | File | What it is |
 |---|---|
 | `analysis.ipynb` | The whole project: download, network, scores, Bloom's labels, graphs and tests |
-| `report.pdf` | Project report |
+| `project_report.pdf` | Project report |
 | `data/recursion_questions.csv` | 1,469 questions (asker, title, text, tags, date) |
 | `data/recursion_answers.csv` | 3,731 answers (answerer, question, score, accepted) |
 | `data/hand_labels.csv` | 30 random questions I labelled by hand, used to test the classifier |
