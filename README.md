@@ -8,9 +8,10 @@ I downloaded about 1,500 questions tagged `recursion` from the Stack Exchange AP
 
 ## How to run
 
-Open `analysis.ipynb` in Jupyter or Google Colab and choose **Run all**. It needs `pandas networkx matplotlib requests beautifulsoup4` (all already installed in Colab; otherwise `pip install -r requirements.txt`).
-
 The notebook uses the CSV files in `data/`, which give the exact numbers in the report. In Colab, upload the `data` folder first. Without it, the notebook downloads fresh data from the API (about 45 requests), and the numbers will be slightly different. The notebook is saved with its outputs, so you can also just read it on GitHub.
+
+Open `analysis.ipynb` in Jupyter or Google Colab (I found easier) and choose **Run all**. It needs `pandas networkx matplotlib requests beautifulsoup4` (all already installed in Colab; otherwise `pip install -r requirements.txt`).
+
 
 ## Files
 
